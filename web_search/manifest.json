@@ -1,0 +1,12 @@
+{
+  "name": "web_search",
+  "description": "Search the web for current information and return a summarised answer with source URLs.",
+  "entrypoint": "run.py",
+  "async": false,
+  "parameters": {
+    "query": {
+      "type": "string",
+      "description": "A detailed query describing what to search for, written as if you are talking to a research assistant. Include context on why you need the information, what specific facts or details to look for, and what format you want the answer in. Be verbose rather than terse — the more detail you provide, the better the results."
+    }
+  }
+}
