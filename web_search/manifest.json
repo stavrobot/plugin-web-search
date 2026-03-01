@@ -2,7 +2,7 @@
   "name": "web_search",
   "description": "Search the web for current information and return a summarised answer with source URLs.",
   "entrypoint": "run.py",
-  "async": false,
+  "async": true,
   "parameters": {
     "query": {
       "type": "string",

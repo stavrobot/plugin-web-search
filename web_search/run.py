@@ -20,7 +20,7 @@ SYSTEM_PROMPT = (
     "answers rather than hedging."
 )
 
-MAX_USES = 5
+MAX_USES = 3
 MAX_TOKENS = 4096
 ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages"
 
