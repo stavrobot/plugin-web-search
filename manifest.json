@@ -1,6 +1,7 @@
 {
   "name": "web-search",
   "description": "Search the web for current information using the Anthropic web search API.",
+  "summary": "Search the web using Anthropic web search",
   "config": {
     "anthropic_api_key": {
       "description": "Anthropic API key used to call the Messages API with the web search tool.",
