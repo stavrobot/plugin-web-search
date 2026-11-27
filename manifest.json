@@ -10,7 +10,7 @@
     "model": {
       "description": "Anthropic model to use for web search (e.g. claude-opus-4-5).",
       "required": true,
-      "secret": false
+      "type": "text"
     }
   }
 }
